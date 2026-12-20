@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 
+import { spawn } from 'node:child_process';
+
 /**
  * Clear OPENAI_API_KEY to match the starter's expected behaviour, then start Next.js.
  */
 delete process.env.OPENAI_API_KEY;
-
-const { spawn } = require('node:child_process');
 
 const child = spawn('next', ['dev'], {
   stdio: 'inherit',
